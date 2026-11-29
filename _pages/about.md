@@ -40,6 +40,7 @@ Semi-supervised Learning; Out-of-distribution Detection; AI for Science; Graph l
 * AAAI 2023-2024
 
 ## Recent News
+* 2026/11/29: 1 paper accepted to TKDE.
 * 2026/09/25: 1 paper accepted to NeurIPS 2026. Congratulations to Kunpeng Sui.
 * 2026/05/02: 1 paper accepted to ICML 2026. Congratulations to Yuxiang Xu.
 * 2026/02/04: 1 paper accepted to KBS.
@@ -73,10 +74,6 @@ Semi-supervised Learning; Out-of-distribution Detection; AI for Science; Graph l
 
 ## Publications 
 ### Preprint
-
-* Yicong Dong, **Rundong He***, Guangyao Chen, Wentao Zhang, Zhongyi Han, Jieming Shi, Yilong Yin. 
-
-   G-OSR: A Comprehensive Benchmark for Graph Open-Set Recognition. [paper](https://arxiv.org/abs/2503.00476)
 
 * Hao Sun, **Rundong He***, Zhongyi Han, Zhicong Lin, Yongshun Gong, Yilong Yin.  (Note: * denotes the corresponding author)
   
@@ -154,6 +151,10 @@ Semi-supervised Learning; Out-of-distribution Detection; AI for Science; Graph l
 
 
 ### Accepted Journal
+
+* Yicong Dong, **Rundong He***, Guangyao Chen, Wentao Zhang, Zhongyi Han, Jieming Shi, Yilong Yin. 
+
+   G-OSR: A Comprehensive Benchmark for Graph Open-Set Recognition. [paper](https://arxiv.org/abs/2503.00476). TKDE (CCF A), 2026
 
 * Yicong Dong; **Rundong He***; Zhongyi Han; Jieming Shi; Yilong Yin. (Note: * denotes the corresponding author)
 
