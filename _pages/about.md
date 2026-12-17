@@ -41,7 +41,7 @@ Semi-supervised Learning; Out-of-distribution Detection; AI for Science; Graph l
 * Scientific Reports
 
 ## Recent News
-* 2026/11/29: 1 paper accepted to ICLR 2027.
+* 2026/12/17: 1 paper accepted to ICLR 2027.
 * 2026/11/29: 1 paper accepted to TKDE.
 * 2026/10/16: Congratulations to Yuxiang Xu (co-advised with Prof. Yilong Yin), for winning the National Scholarship (2025-2026).
 * 2026/09/25: 1 paper accepted to NeurIPS 2026. Congratulations to Kunpeng Sui.
